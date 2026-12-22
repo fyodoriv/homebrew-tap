@@ -13,15 +13,19 @@ brew install fyodoriv/tap/<formula>
 
 | Formula | What it installs | Status |
 |---|---|---|
-| `agentbrew-hook` | agentbrew's native hook runner | Coming with agentbrew's revamp milestone M4 |
-| `agentbrew` | the agentbrew CLI | Planned; replaces the npm package |
-| `tasks-md` | the `tasks.md` task-file linter | Planned |
+| `agentbrew-hook` | agentbrew's native hook runner | Ready |
+| `agentbrew` | the agentbrew CLI | Ready; replaces the npm package |
+| `tasks-md` | native checks for `TASKS.md` files and task issues | Ready; built from source |
 
-There are no formulae yet. This table changes when each one ships.
+`tasks-md` replaces the old npm packages `@tasks-md/cli`, `@tasks-md/lint`, `@tasks-md/parser` and `tasks-mcp` for checks. It has no MCP server.
 
 ## How updates arrive
 
-Nobody edits this repo by hand. Each tool's own GitHub Actions release job updates its formula here after a green release. Run `brew upgrade` to get the new version.
+The release job in agentbrew updates `agentbrew` and `agentbrew-hook` here after a green release. Do not edit those two by hand.
+
+`tasks-md` changes rarely, so a pull request updates it: push a `native-v<version>` tag in [tasksmd/tasks.md](https://github.com/tasksmd/tasks.md), then change the `url` and `sha256` in `Formula/tasks-md.rb`.
+
+Run `brew upgrade` to get a new version.
 
 ## Problems and ideas
 
