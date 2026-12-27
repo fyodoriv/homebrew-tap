@@ -2,8 +2,8 @@
 class Agentbrew < Formula
   desc "Sync skills, MCP servers, rules and commands across AI coding agents"
   homepage "https://github.com/fyodoriv/agentbrew"
-  url "https://github.com/fyodoriv/agentbrew/releases/download/v2.2.2/agentbrew-2.2.2.tgz"
-  sha256 "90ea6249cff79cfca420b66712c334ffbcc2a70629735d0a7bce060137e6c397"
+  url "https://github.com/fyodoriv/agentbrew/releases/download/v2.2.3/agentbrew-2.2.3.tgz"
+  sha256 "7bee2c5743207fa3fc23f6139edb1e4cd7068844c2fa69c510f3202a45e79e78"
   license "MIT"
 
   depends_on "node"
