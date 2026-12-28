@@ -2,20 +2,20 @@
 class AgentbrewHook < Formula
   desc "Native entry point that runs agentbrew's agent hooks"
   homepage "https://github.com/fyodoriv/agentbrew"
-  version "2.6.0"
+  version "3.0.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/fyodoriv/agentbrew/releases/download/v2.6.0/agentbrew-hook-2.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "522b027b658a6f2ab2a06b59a364675a0990f3ceed5b662416377fbc1adf0bdd"
+      url "https://github.com/fyodoriv/agentbrew/releases/download/v3.0.0/agentbrew-hook-3.0.0-aarch64-apple-darwin.tar.gz"
+      sha256 "335d6a0c6110ffa93b09e1b4b8bc30d402823ae038a379b828576b16d88b2ac9"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/fyodoriv/agentbrew/releases/download/v2.6.0/agentbrew-hook-2.6.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f591d05f60f8ed5f6b9d405758ef5717f6c29a1d6e55b381fa485b6ed0645f6e"
+      url "https://github.com/fyodoriv/agentbrew/releases/download/v3.0.0/agentbrew-hook-3.0.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "42dbbb2e32f29bb5f7a740308f533f3fe5b6452a733859d086b633711063d5a1"
     end
   end
 
